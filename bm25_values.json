@@ -1,0 +1,1 @@
+{"avgdl": 3.5, "n_docs": 2, "doc_freq": {"indices": [3871233692, 3131402060, 564731308, 2739426334, 2019785588, 820773949, 3402301762], "values": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]}, "b": 0.75, "k1": 1.2, "lower_case": true, "remove_punctuation": true, "remove_stopwords": true, "stem": true, "language": "english"}
